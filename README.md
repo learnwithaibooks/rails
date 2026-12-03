@@ -6,7 +6,7 @@ Code for the book *Learn Rails with AI*. In the book you build Tadaa, a small cl
 
 - `ch01/` is the Tadaa app as it stands at the end of Chapter 1. Each later chapter gets its own folder (`ch02/`, `ch03/`, and so on) with the app as it stands at the end of that chapter.
 - Do the work yourself, with your AI, **before** you open a chapter folder. The point of the book is that you can explain every line you keep. Use the folder to compare afterwards, or to get unstuck if your own app has drifted.
-- Finished solutions to the practice exercises will live separately, in a `solutions/` folder, added later. They are kept apart so you do the SURE work first.
+- Finished solutions to the practice exercises live separately, in the `solutions/` folder (for example `solutions/ch01/`). They are kept apart so you do the SURE work first.
 
 ## Versions
 
