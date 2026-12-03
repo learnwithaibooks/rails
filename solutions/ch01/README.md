@@ -7,7 +7,7 @@ Do the exercise yourself, with your AI, before you read this.
 ## 1. Add a sentence to `SPEC.md`
 
 ```
-4. On the list, each product's name links to its page.
+5. On the list, each product's name links to its page.
 ```
 
 ## 2. Make the name a link
